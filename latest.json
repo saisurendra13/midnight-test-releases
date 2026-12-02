@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "product": "Midnight",
+  "channel": "test",
+  "version": "1.0.3-mid.2",
+  "code": 10302,
+  "min_code": 10302,
+  "released": "2026-12-03T00:00:00Z",
+  "rollout": 0,
+  "notes": "TEST CHANNEL. Do not use on a real install. Build under test.",
+  "assets": {
+    "win": {
+      "name": "Midnight-1.0.3.2-win.zip",
+      "url": "https://github.com/saisurendra13/midnight-test-releases/releases/download/v1.0.3.2/Midnight-1.0.3.2-win.zip",
+      "size": 0,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  }
+}
