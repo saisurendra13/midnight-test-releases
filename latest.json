@@ -4,10 +4,10 @@
     "channel":  "test",
     "version":  "1.0.4-mid",
     "code":  1000400,
-    "min_code":  1000302,
-    "released":  "2026-12-02T22:10:37Z",
+    "min_code":  1000300,
+    "released":  "2026-12-03T01:20:17Z",
     "rollout":  100,
-    "notes":  "1.0.4: recovery diagnostics, helper-task handling, refreshed UI, internal fixes.",
+    "notes":  "Midnight 1.0.4.",
     "assets":  {
                    "win":  {
                                "name":  "Midnight-1.0.4-win.zip",
